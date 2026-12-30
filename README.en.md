@@ -25,16 +25,25 @@
   </p>
 
   <p>
-    <a href="https://github.com/cx342662/CatTV/releases">Download</a> &middot; <a href="README.md">Full documentation (简体中文)</a> &middot; <a href="#disclaimer">Disclaimer</a> &middot; <a href="#acknowledgements">Acknowledgements</a> &middot; <a href="#star-history">Star History</a>
+    <a href="https://github.com/cx342662/CatTV/releases">Download</a> &middot; <a href="https://www.cattv.abrdns.com/">Official website</a> &middot; <a href="README.md">Full documentation (简体中文)</a> &middot; <a href="#disclaimer">Disclaimer</a> &middot; <a href="#acknowledgements">Acknowledgements</a> &middot; <a href="#star-history">Star History</a>
   </p>
 </div>
+
+## Features and installation
+
+- Local video playback and user-configured lawful on-demand and live sources.
+- Playback history and picture-in-picture, subject to device and version support.
+- Android phones, tablets, TVs and Windows; iOS is in development.
+
+Obtain the appropriate installer from the official website or Releases. Only import sources you are authorized to access. Third-party configurations may pose security, privacy and copyright risks. This disclaimer does not exclude liability imposed by law.
+
 
 ---
 ## About
 
 CatTV is an open-source shell player based on AVBox. It provides only the playback UI, source configuration management and local playback.
 
-- No built-in movies, live channels, EPG data or third-party parsing endpoints.
+- No built-in movies, live channels or third-party parsing endpoints.
 - Playback history, source settings and watch records stay only on your device.
 - No ads, no analytics or tracking SDKs.
 - Open source under the AGPL-3.0 license.
@@ -103,7 +112,7 @@ CatTV is an open-source shell player based on AVBox. It provides only the playba
 ### 1. Nature of the Software
 
 1. CatTV is an Android video player derived from the open-source **AVBox** project with branding adjustments and further development. It provides only a playback UI, source configuration management and local playback.
-2. By default the software does **not** bundle, embed or supply any films, TV content, live channels, program guides, subscription services or third-party parsing endpoints.
+2. By default the software does **not** bundle, embed or supply any films, TV content, live channels, subscription services or third-party parsing endpoints.
 3. The developers do not produce, upload, store, distribute or operate any content.
 
 ### 2. Third-Party Content and Sources
@@ -139,7 +148,7 @@ Special thanks to **[XiaochangXu](https://github.com/XiaochangXu)** for creating
 1. The software is provided "as is", without any express or implied warranty of fitness, stability, error-free operation or uninterrupted service.
 2. Any legal dispute, data-security risk or financial loss arising from user-configured third-party sources or visits to third-party websites is borne by the user and the relevant third party; the developers accept no liability.
 3. The developers are not liable for any direct or indirect loss arising from use of the software, except where mandatory law provides otherwise.
-4. EPG (electronic program guide) data bundled with the software is used only for channel-name matching; channel logos come from public sources and remain the property of their owners. Rights holders who believe their rights are infringed may request removal via the notice mechanism below.
+
 
 ### 6. Notice and Takedown
 
