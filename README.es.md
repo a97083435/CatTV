@@ -25,16 +25,25 @@
   </p>
 
   <p>
-    <a href="https://github.com/cx342662/CatTV/releases">Descarga</a> &middot; <a href="README.md">Documentación completa（简体中文）</a> &middot; <a href="#disclaimer">Descargo</a> &middot; <a href="#acknowledgements">Agradecimientos</a> &middot; <a href="#star-history">Star History</a>
+    <a href="https://github.com/cx342662/CatTV/releases">Descarga</a> &middot; <a href="https://www.cattv.abrdns.com/">Sitio web oficial</a> &middot; <a href="README.md">Documentación completa（简体中文）</a> &middot; <a href="#disclaimer">Descargo</a> &middot; <a href="#acknowledgements">Agradecimientos</a> &middot; <a href="#star-history">Star History</a>
   </p>
 </div>
+
+## Funciones e instalación
+
+- Reproducción local y fuentes legales bajo demanda y en directo configuradas por el usuario.
+- Historial de reproducción e imagen en imagen, según el dispositivo y la versión.
+- Teléfonos, tabletas y televisores Android, además de Windows; iOS está en desarrollo.
+
+Obtenga el instalador correspondiente en el sitio oficial o en Releases. Importe únicamente fuentes a las que tenga derecho de acceso. Las configuraciones de terceros pueden presentar riesgos de seguridad, privacidad y derechos de autor. Este descargo no excluye las responsabilidades exigidas por ley.
+
 
 ---
 ## Acerca de CatTV
 
 CatTV es un reproductor de código abierto basado en AVBox. Solo ofrece la interfaz de reproducción, la gestión de fuentes y la reproducción local.
 
-- No incluye películas, canales en directo, guías de programación ni endpoints de terceros.
+- No incluye películas, canales en directo ni endpoints de terceros.
 - El historial, la configuración de fuentes y los registros permanecen solo en el dispositivo.
 - Sin publicidad, analítica ni SDK de seguimiento.
 - Código abierto bajo la licencia AGPL-3.0.
@@ -103,7 +112,7 @@ CatTV es un reproductor de código abierto basado en AVBox. Solo ofrece la inter
 ### 1. Naturaleza del software
 
 1. CatTV es un reproductor de vídeo para Android derivado del proyecto de código abierto **AVBox**, con ajustes de marca y desarrollo posterior. Solo ofrece la interfaz de reproducción, la gestión de fuentes y la reproducción local.
-2. Por defecto, el software **no incluye, integra ni proporciona** películas, series, canales en directo, guías de programación, servicios de suscripción ni endpoints de análisis de terceros.
+2. Por defecto, el software **no incluye, integra ni proporciona** películas, series, canales en directo, servicios de suscripción ni endpoints de análisis de terceros.
 3. Los desarrolladores no participan en la producción, carga, almacenamiento, distribución ni explotación de ningún contenido.
 
 ### 2. Contenidos de terceros y configuración de fuentes
@@ -139,7 +148,7 @@ Agradecemos especialmente a **[XiaochangXu](https://github.com/XiaochangXu)** po
 1. El software se proporciona «tal cual», sin garantía expresa o implícita de idoneidad, estabilidad, ausencia de errores o funcionamiento ininterrumpido.
 2. Cualquier controversia legal, riesgo de seguridad de los datos o pérdida económica derivada de fuentes de terceros configuradas por el usuario o del acceso a sitios de terceros será asumida por el usuario y el tercero correspondiente; los desarrolladores no asumen responsabilidad alguna.
 3. Los desarrolladores no responden de los daños directos o indirectos derivados del uso del software, salvo disposición imperativa en contrario.
-4. Los datos EPG (guía electrónica de programas) incluidos se utilizan únicamente para correlacionar nombres de canales; los logotipos proceden de fuentes públicas y sus derechos pertenecen a sus titulares. Si un titular considera que se infringen sus derechos, puede solicitar la retirada mediante el procedimiento de notificación más abajo.
+
 
 ### 6. Notificación y retirada (reclamaciones de titulares)
 
